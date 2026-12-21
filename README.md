@@ -59,6 +59,22 @@ exit: 0
 The numbers above are from the French release of October 2026 (`vintage: 202610`) and change when
 French updates his files. Every output names the release it was computed on.
 
+## Agent benchmark
+
+I measured whether an AI agent answers Fama-French questions better with `ff-axi` than with plain Python and pandas. The test was 342 headless Claude Code runs (run 3 of three rounds) on 22 tasks, each with one exact answer scored against two independent reference programs. No LLM judge was used.
+
+`ff-axi` against plain Python, same day. Except for the wrong-answer row, the figures are Claude Sonnet 5.5 medians on the main set:
+
+| Measure | ff-axi | plain Python |
+|---|---|---|
+| Wrong answers (both models) | 0 of 228 runs | 4 of 96 runs (main set) |
+| Output tokens | -54% | baseline |
+| Wall time | -27% | baseline |
+| Median cost per task | -39% | baseline |
+| Total tokens | +14% alone, tied with the skill file | baseline |
+
+Per-model error tests are not significant, and Haiku 5.5 benefits only with the skill file. Design, all result tables, wrong answers, limits and known defects: [bench/STUDY.md](bench/STUDY.md).
+
 ## Commands
 
 | command | what it does |
