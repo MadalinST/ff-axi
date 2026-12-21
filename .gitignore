@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+# Fama-French data is copyright Fama and French: never commit or ship it.
+# The same holds for Robert Shiller's workbook.
+*.zip
+*.xls
+*.xlsx
+*.csv
+
+
+# Published paper numbers (not data): the replication targets are committed.
+!replication/moreira-muir/targets.csv
+!replication/moreira-muir/figure_targets.csv
+
+# Dummy text under the pinned file names (no data), to show a checksum error.
+!tests/fixtures/corrupt-cache/pinned/*.zip
+!tests/fixtures/corrupt-cache/pinned/*.xls
+
+# Derived results of the public replication ballast (MIT), no Fama-French returns.
+!replication/moreira-muir/ballast/*.csv

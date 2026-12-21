@@ -1,0 +1,12 @@
+figure,page,quantity,printed,published,decimals,relation
+3,1618,buy_and_hold_end_value,"about $4,000",4000,0,=
+3,1618,managed_end_value,"around $20,000",20000,0,=
+4,1627,gain_unrestricted,around 60%,60,0,=
+4,1627,gamma_at_target_1.0,risk-aversion about 2.2,2.2,1,=
+4,1627,gain_cap_1.5_target_1.0,about 45%,45,0,=
+4,1627,gain_cap_1_target_0.6,about 50%,50,0,=
+4,1621,gain_from_sharpe_ratios,65%,65,0,=
+5,1632,weight_fall_on_impact,by 50% on impact,50,0,=
+5,1633,months_weight_below_average,roughly 12 months,12,0,=
+5,1633,sample_autocorrelation_12_months,larger than 0.2,0.2,1,>
+6,1633,market_alpha_significant_up_to_months,up to 18 months,18,0,=

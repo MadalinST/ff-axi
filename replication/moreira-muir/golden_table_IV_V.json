@@ -1,0 +1,429 @@
+{
+ "convention": {
+  "rv": "var_ddof1",
+  "monthly_return": "monthly_file",
+  "c_sample": "all_months",
+  "se": "HC1",
+  "rmse_dof": "n-k",
+  "end_month": "2015-04",
+  "forecast_model": "ar3_log_variance",
+  "ar_fit": "regression",
+  "forecast": "exp",
+  "forecast_c": "own",
+  "turnover": "changes",
+  "percentile": "inverted_cdf",
+  "costs": "unrounded",
+  "option_panel_c": "full_sample"
+ },
+ "inputs": {
+  "ff3_daily_201509": "50c21aa85da2fadc46a5ea47be6df34545b3679e40dfd1a3054e61f1f6406e5e",
+  "ff3_monthly_201509": "095f419829ac513de3a6f2e4cdf00cd2b664e51769523600693750c0612c5f81"
+ },
+ "cells": {
+  "IV/realized_variance/abs_dw": {
+   "value": 0.732613,
+   "reproduced": "0.73",
+   "status": "PASS"
+  },
+  "IV/realized_variance/mean_return_pct": {
+   "value": 9.627229,
+   "reproduced": "9.63",
+   "status": "FAIL"
+  },
+  "IV/realized_variance/alpha_pct": {
+   "value": 4.863953,
+   "reproduced": "4.86",
+   "status": "PASS"
+  },
+  "IV/realized_variance/alpha_1bps": {
+   "value": 4.776039,
+   "reproduced": "4.78",
+   "status": "FAIL"
+  },
+  "IV/realized_variance/alpha_10bps": {
+   "value": 3.984817,
+   "reproduced": "3.98",
+   "status": "PASS"
+  },
+  "IV/realized_variance/alpha_14bps": {
+   "value": 3.633162,
+   "reproduced": "3.63",
+   "status": "PASS"
+  },
+  "IV/realized_variance/breakeven_bps": {
+   "value": 55.326518,
+   "reproduced": "55",
+   "status": "FAIL"
+  },
+  "IV/realized_vol/abs_dw": {
+   "value": 0.381843,
+   "reproduced": "0.38",
+   "status": "PASS"
+  },
+  "IV/realized_vol/mean_return_pct": {
+   "value": 9.94455,
+   "reproduced": "9.94",
+   "status": "FAIL"
+  },
+  "IV/realized_vol/alpha_pct": {
+   "value": 3.320158,
+   "reproduced": "3.32",
+   "status": "FAIL"
+  },
+  "IV/realized_vol/alpha_1bps": {
+   "value": 3.274337,
+   "reproduced": "3.27",
+   "status": "FAIL"
+  },
+  "IV/realized_vol/alpha_10bps": {
+   "value": 2.861947,
+   "reproduced": "2.86",
+   "status": "FAIL"
+  },
+  "IV/realized_vol/alpha_14bps": {
+   "value": 2.678663,
+   "reproduced": "2.68",
+   "status": "FAIL"
+  },
+  "IV/realized_vol/breakeven_bps": {
+   "value": 72.459126,
+   "reproduced": "72",
+   "status": "FAIL"
+  },
+  "IV/expected_variance/abs_dw": {
+   "value": 0.366889,
+   "reproduced": "0.37",
+   "status": "PASS"
+  },
+  "IV/expected_variance/mean_return_pct": {
+   "value": 9.53075,
+   "reproduced": "9.53",
+   "status": "FAIL"
+  },
+  "IV/expected_variance/alpha_pct": {
+   "value": 3.847058,
+   "reproduced": "3.85",
+   "status": "FAIL"
+  },
+  "IV/expected_variance/alpha_1bps": {
+   "value": 3.803031,
+   "reproduced": "3.80",
+   "status": "FAIL"
+  },
+  "IV/expected_variance/alpha_10bps": {
+   "value": 3.406791,
+   "reproduced": "3.41",
+   "status": "FAIL"
+  },
+  "IV/expected_variance/alpha_14bps": {
+   "value": 3.230684,
+   "reproduced": "3.23",
+   "status": "FAIL"
+  },
+  "IV/expected_variance/breakeven_bps": {
+   "value": 87.380127,
+   "reproduced": "87",
+   "status": "FAIL"
+  },
+  "IV/no_leverage/abs_dw": {
+   "value": 0.164369,
+   "reproduced": "0.16",
+   "status": "PASS"
+  },
+  "IV/no_leverage/mean_return_pct": {
+   "value": 5.578239,
+   "reproduced": "5.58",
+   "status": "FAIL"
+  },
+  "IV/no_leverage/alpha_pct": {
+   "value": 2.100637,
+   "reproduced": "2.10",
+   "status": "FAIL"
+  },
+  "IV/no_leverage/alpha_1bps": {
+   "value": 2.080913,
+   "reproduced": "2.08",
+   "status": "FAIL"
+  },
+  "IV/no_leverage/alpha_10bps": {
+   "value": 1.903394,
+   "reproduced": "1.90",
+   "status": "FAIL"
+  },
+  "IV/no_leverage/alpha_14bps": {
+   "value": 1.824497,
+   "reproduced": "1.82",
+   "status": "FAIL"
+  },
+  "IV/no_leverage/breakeven_bps": {
+   "value": 106.500221,
+   "reproduced": "107",
+   "status": "FAIL"
+  },
+  "IV/leverage_1.5/abs_dw": {
+   "value": 0.29075,
+   "reproduced": "0.29",
+   "status": "FAIL"
+  },
+  "IV/leverage_1.5/mean_return_pct": {
+   "value": 7.136936,
+   "reproduced": "7.14",
+   "status": "FAIL"
+  },
+  "IV/leverage_1.5/alpha_pct": {
+   "value": 3.074685,
+   "reproduced": "3.07",
+   "status": "FAIL"
+  },
+  "IV/leverage_1.5/alpha_1bps": {
+   "value": 3.039795,
+   "reproduced": "3.04",
+   "status": "FAIL"
+  },
+  "IV/leverage_1.5/alpha_10bps": {
+   "value": 2.725785,
+   "reproduced": "2.73",
+   "status": "FAIL"
+  },
+  "IV/leverage_1.5/alpha_14bps": {
+   "value": 2.586225,
+   "reproduced": "2.59",
+   "status": "FAIL"
+  },
+  "IV/leverage_1.5/breakeven_bps": {
+   "value": 88.125052,
+   "reproduced": "88",
+   "status": "FAIL"
+  },
+  "V/realized_variance/alpha": {
+   "value": 4.863953,
+   "reproduced": "4.86",
+   "status": "PASS"
+  },
+  "V/realized_variance/alpha_se": {
+   "value": 1.555276,
+   "reproduced": "1.56",
+   "status": "PASS"
+  },
+  "V/realized_variance/sharpe": {
+   "value": 0.514805,
+   "reproduced": "0.51",
+   "status": "FAIL"
+  },
+  "V/realized_variance/appraisal_ratio": {
+   "value": 0.327878,
+   "reproduced": "0.33",
+   "status": "FAIL"
+  },
+  "V/realized_variance/w_p50": {
+   "value": 0.922961,
+   "reproduced": "0.92",
+   "status": "FAIL"
+  },
+  "V/realized_variance/w_p75": {
+   "value": 1.588612,
+   "reproduced": "1.59",
+   "status": "PASS"
+  },
+  "V/realized_variance/w_p90": {
+   "value": 2.643608,
+   "reproduced": "2.64",
+   "status": "PASS"
+  },
+  "V/realized_variance/w_p99": {
+   "value": 6.939235,
+   "reproduced": "6.94",
+   "status": "FAIL"
+  },
+  "V/realized_vol/alpha": {
+   "value": 3.320158,
+   "reproduced": "3.32",
+   "status": "FAIL"
+  },
+  "V/realized_vol/alpha_se": {
+   "value": 1.015194,
+   "reproduced": "1.02",
+   "status": "PASS"
+  },
+  "V/realized_vol/sharpe": {
+   "value": 0.531773,
+   "reproduced": "0.53",
+   "status": "PASS"
+  },
+  "V/realized_vol/appraisal_ratio": {
+   "value": 0.334277,
+   "reproduced": "0.33",
+   "status": "PASS"
+  },
+  "V/realized_vol/w_p50": {
+   "value": 1.226957,
+   "reproduced": "1.23",
+   "status": "PASS"
+  },
+  "V/realized_vol/w_p75": {
+   "value": 1.609706,
+   "reproduced": "1.61",
+   "status": "PASS"
+  },
+  "V/realized_vol/w_p90": {
+   "value": 2.076521,
+   "reproduced": "2.08",
+   "status": "PASS"
+  },
+  "V/realized_vol/w_p99": {
+   "value": 3.364291,
+   "reproduced": "3.36",
+   "status": "PASS"
+  },
+  "V/expected_variance/alpha": {
+   "value": 3.847058,
+   "reproduced": "3.85",
+   "status": "PASS"
+  },
+  "V/expected_variance/alpha_se": {
+   "value": 1.359962,
+   "reproduced": "1.36",
+   "status": "PASS"
+  },
+  "V/expected_variance/sharpe": {
+   "value": 0.509646,
+   "reproduced": "0.51",
+   "status": "PASS"
+  },
+  "V/expected_variance/appraisal_ratio": {
+   "value": 0.300638,
+   "reproduced": "0.30",
+   "status": "PASS"
+  },
+  "V/expected_variance/w_p50": {
+   "value": 1.107243,
+   "reproduced": "1.11",
+   "status": "PASS"
+  },
+  "V/expected_variance/w_p75": {
+   "value": 1.70698,
+   "reproduced": "1.71",
+   "status": "PASS"
+  },
+  "V/expected_variance/w_p90": {
+   "value": 2.383701,
+   "reproduced": "2.38",
+   "status": "PASS"
+  },
+  "V/expected_variance/w_p99": {
+   "value": 4.584545,
+   "reproduced": "4.58",
+   "status": "PASS"
+  },
+  "V/no_leverage/alpha": {
+   "value": 2.100637,
+   "reproduced": "2.10",
+   "status": "FAIL"
+  },
+  "V/no_leverage/alpha_se": {
+   "value": 0.707239,
+   "reproduced": "0.71",
+   "status": "PASS"
+  },
+  "V/no_leverage/sharpe": {
+   "value": 0.518977,
+   "reproduced": "0.52",
+   "status": "PASS"
+  },
+  "V/no_leverage/appraisal_ratio": {
+   "value": 0.308528,
+   "reproduced": "0.31",
+   "status": "FAIL"
+  },
+  "V/no_leverage/w_p50": {
+   "value": 0.922961,
+   "reproduced": "0.92",
+   "status": "FAIL"
+  },
+  "V/no_leverage/w_p75": {
+   "value": 1.0,
+   "reproduced": "1",
+   "status": "PASS"
+  },
+  "V/no_leverage/w_p90": {
+   "value": 1.0,
+   "reproduced": "1",
+   "status": "PASS"
+  },
+  "V/no_leverage/w_p99": {
+   "value": 1.0,
+   "reproduced": "1",
+   "status": "PASS"
+  },
+  "V/leverage_1.5/alpha": {
+   "value": 3.074685,
+   "reproduced": "3.07",
+   "status": "FAIL"
+  },
+  "V/leverage_1.5/alpha_se": {
+   "value": 0.977134,
+   "reproduced": "0.98",
+   "status": "PASS"
+  },
+  "V/leverage_1.5/sharpe": {
+   "value": 0.531551,
+   "reproduced": "0.53",
+   "status": "PASS"
+  },
+  "V/leverage_1.5/appraisal_ratio": {
+   "value": 0.33173,
+   "reproduced": "0.33",
+   "status": "PASS"
+  },
+  "V/leverage_1.5/w_p50": {
+   "value": 0.922961,
+   "reproduced": "0.92",
+   "status": "FAIL"
+  },
+  "V/leverage_1.5/w_p75": {
+   "value": 1.5,
+   "reproduced": "1.5",
+   "status": "PASS"
+  },
+  "V/leverage_1.5/w_p90": {
+   "value": 1.5,
+   "reproduced": "1.5",
+   "status": "PASS"
+  },
+  "V/leverage_1.5/w_p99": {
+   "value": 1.5,
+   "reproduced": "1.5",
+   "status": "PASS"
+  },
+  "V/buy_and_hold/sharpe": {
+   "value": 0.389887,
+   "reproduced": "0.39",
+   "status": "PASS"
+  },
+  "V/vol_timing/sharpe": {
+   "value": 0.589446,
+   "reproduced": "0.59",
+   "status": "PASS"
+  },
+  "V/vol_timing/alpha": {
+   "value": 4.034674,
+   "reproduced": "4.03",
+   "status": "PASS"
+  },
+  "V/vol_timing/alpha_se": {
+   "value": 1.788566,
+   "reproduced": "1.79",
+   "status": "FAIL"
+  },
+  "V/vol_timing/beta": {
+   "value": 0.529654,
+   "reproduced": "0.53",
+   "status": "PASS"
+  },
+  "V/vol_timing/appraisal_ratio": {
+   "value": 0.441732,
+   "reproduced": "0.44",
+   "status": "PASS"
+  }
+ }
+}

@@ -1,0 +1,72 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ff-axi"
+version = "0.1.0"
+description = "Fama-French factor analysis for AI agents and humans, with a cell-by-cell replication of Volatility-Managed Portfolios (2017)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Madalin-Stefan Titiriga" }]
+keywords = ["fama-french", "factor-investing", "asset-pricing", "replication", "quantitative-finance", "volatility", "cli", "ai-agents", "axi"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+requires-python = ">=3.12"
+dependencies = ["numpy>=1.26"]
+
+[project.urls]
+Homepage = "https://github.com/MadalinST/ff-axi"
+Source = "https://github.com/MadalinST/ff-axi"
+Issues = "https://github.com/MadalinST/ff-axi/issues"
+
+[project.scripts]
+ff-axi = "ff_axi.entry:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.17.8",
+]
+
+# The source package lists its files. Without a list it would take every file that .gitignore does not
+# name, such as local settings and editor files.
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src/ff_axi",
+    "/tests/*.py",
+    "/tests/fixtures/corrupt-cache",
+    "/docs",
+    "/skills",
+    "/replication/moreira-muir",
+    "/README.md",
+    "/LICENSE",
+    "/CITATION.cff",
+    "/CONTRIBUTING.md",
+    "/SECURITY.md",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ff_axi"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"replication/moreira-muir/targets.csv" = "ff_axi/moreira_muir_targets.csv"
+"replication/moreira-muir/figure_targets.csv" = "ff_axi/moreira_muir_figure_targets.csv"
+"replication/moreira-muir/claims.json" = "ff_axi/moreira_muir_claims.json"
+"replication/moreira-muir/ballast_table1.json" = "ff_axi/ballast_table1.json"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ff-axi"
+abstract: >-
+  A command-line tool for the Fama-French factor time series, for AI agents and people, with a
+  cell-by-cell replication of Moreira and Muir (2017) as its validation.
+type: software
+authors:
+  - family-names: "Titiriga"
+    given-names: "Madalin-Stefan"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/MadalinST/ff-axi"
+keywords:
+  - fama-french
+  - factor-investing
+  - asset-pricing
+  - replication

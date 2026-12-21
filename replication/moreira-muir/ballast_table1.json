@@ -1,0 +1,104 @@
+{
+ "about": "Table I Panel A of the public replication ballast, for comparison only. These values are never a target; the targets are in targets.csv.",
+ "project": "ballast",
+ "url": "https://github.com/mal0ware/ballast",
+ "commit": "96fa404758460215405888c1b7bd2ff59ec4c7fd",
+ "sources": [
+  {
+   "path": "results/table1_paper_sample.csv",
+   "sha256": "742ccdabcb74db27744038a240aa88ac84359c7ac17284b6e6065a1c34b7b494"
+  },
+  {
+   "path": "results/table1_differences.csv",
+   "sha256": "fea2c618963fc18faff6504bdffec1e324b5baff8a619365bd3918f97282685b"
+  },
+  {
+   "path": "results/data_vintage.json",
+   "sha256": "48ed9c80e0ed295327a4f9782ee0aba4281208f58f85507b8d588f17e3368923"
+  }
+ ],
+ "data_vintage": {
+  "crsp_release": "202609",
+  "last_month_in_data": "2026-09",
+  "downloaded_utc": "2026-11-23T06:24:25Z",
+  "files": {
+   "F-F_Research_Data_Factors.csv": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618",
+   "F-F_Research_Data_Factors_daily.csv": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+   "F-F_Momentum_Factor.csv": "27ed60e5b2caa9ea334a261cddfa864a9926f6bf45e9677c95dfd835c5abb315",
+   "F-F_Momentum_Factor_daily.csv": "e56d5bc845544e2993e77353b12c611cfce3149ef754f9b59fc67904ddadd369",
+   "F-F_Research_Data_5_Factors_2x3.csv": "17d7a575e71d6764a70ddec3f8d887756c0eebf3a60f64d6ba95d2adde3fed26",
+   "F-F_Research_Data_5_Factors_2x3_daily.csv": "e58577223032aa45071a46686f7068900c371b516c9eb04e28e974c34264f84f"
+  }
+ },
+ "license": "MIT License\n\nCopyright (c) 2026 Mal0ss\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+ "samples": {
+  "Mkt": {
+   "start": "1926-08",
+   "end": "2015-04"
+  },
+  "SMB": {
+   "start": "1926-08",
+   "end": "2015-04"
+  },
+  "HML": {
+   "start": "1926-08",
+   "end": "2015-04"
+  },
+  "Mom": {
+   "start": "1927-01",
+   "end": "2015-04"
+  },
+  "RMW": {
+   "start": "1963-08",
+   "end": "2015-04"
+  },
+  "CMA": {
+   "start": "1963-08",
+   "end": "2015-04"
+  }
+ },
+ "cells": [
+  {"column": "Mkt", "statistic": "beta", "value": 0.601057, "paper": 0.61, "differs": true},
+  {"column": "Mkt", "statistic": "beta_se", "value": 0.053011, "paper": 0.05, "differs": false},
+  {"column": "Mkt", "statistic": "alpha", "value": 4.93189, "paper": 4.86, "differs": true},
+  {"column": "Mkt", "statistic": "alpha_se", "value": 1.565729, "paper": 1.56, "differs": true},
+  {"column": "Mkt", "statistic": "N", "value": 1065, "paper": 1065, "differs": false},
+  {"column": "Mkt", "statistic": "R2", "value": 0.36127, "paper": 0.37, "differs": true},
+  {"column": "Mkt", "statistic": "RMSE", "value": 51.793164, "paper": 51.39, "differs": true},
+  {"column": "SMB", "statistic": "beta", "value": 0.604977, "paper": 0.62, "differs": true},
+  {"column": "SMB", "statistic": "beta_se", "value": 0.079441, "paper": 0.08, "differs": false},
+  {"column": "SMB", "statistic": "alpha", "value": -0.588422, "paper": -0.58, "differs": true},
+  {"column": "SMB", "statistic": "alpha_se", "value": 0.913392, "paper": 0.91, "differs": false},
+  {"column": "SMB", "statistic": "N", "value": 1065, "paper": 1065, "differs": false},
+  {"column": "SMB", "statistic": "R2", "value": 0.365997, "paper": 0.38, "differs": true},
+  {"column": "SMB", "statistic": "RMSE", "value": 30.54742, "paper": 30.44, "differs": true},
+  {"column": "HML", "statistic": "beta", "value": 0.539395, "paper": 0.57, "differs": true},
+  {"column": "HML", "statistic": "beta_se", "value": 0.074436, "paper": 0.07, "differs": false},
+  {"column": "HML", "statistic": "alpha", "value": 1.727328, "paper": 1.97, "differs": true},
+  {"column": "HML", "statistic": "alpha_se", "value": 1.051954, "paper": 1.02, "differs": true},
+  {"column": "HML", "statistic": "N", "value": 1065, "paper": 1065, "differs": false},
+  {"column": "HML", "statistic": "R2", "value": 0.290947, "paper": 0.32, "differs": true},
+  {"column": "HML", "statistic": "RMSE", "value": 35.682413, "paper": 34.92, "differs": true},
+  {"column": "Mom", "statistic": "beta", "value": 0.450403, "paper": 0.47, "differs": true},
+  {"column": "Mom", "statistic": "beta_se", "value": 0.065387, "paper": 0.07, "differs": false},
+  {"column": "Mom", "statistic": "alpha", "value": 12.828908, "paper": 12.51, "differs": true},
+  {"column": "Mom", "statistic": "alpha_se", "value": 1.716405, "paper": 1.71, "differs": true},
+  {"column": "Mom", "statistic": "N", "value": 1060, "paper": 1060, "differs": false},
+  {"column": "Mom", "statistic": "R2", "value": 0.202863, "paper": 0.22, "differs": true},
+  {"column": "Mom", "statistic": "RMSE", "value": 51.084087, "paper": 50.37, "differs": true},
+  {"column": "RMW", "statistic": "beta", "value": 0.582627, "paper": 0.62, "differs": true},
+  {"column": "RMW", "statistic": "beta_se", "value": 0.083787, "paper": 0.08, "differs": false},
+  {"column": "RMW", "statistic": "alpha", "value": 2.80106, "paper": 2.44, "differs": true},
+  {"column": "RMW", "statistic": "alpha_se", "value": 0.892549, "paper": 0.83, "differs": true},
+  {"column": "RMW", "statistic": "N", "value": 621, "paper": 621, "differs": false},
+  {"column": "RMW", "statistic": "R2", "value": 0.339455, "paper": 0.38, "differs": true},
+  {"column": "RMW", "statistic": "RMSE", "value": 21.839232, "paper": 20.16, "differs": true},
+  {"column": "CMA", "statistic": "beta", "value": 0.672386, "paper": 0.68, "differs": true},
+  {"column": "CMA", "statistic": "beta_se", "value": 0.04846, "paper": 0.05, "differs": false},
+  {"column": "CMA", "statistic": "alpha", "value": 0.360642, "paper": 0.38, "differs": true},
+  {"column": "CMA", "statistic": "alpha_se", "value": 0.674393, "paper": 0.67, "differs": false},
+  {"column": "CMA", "statistic": "N", "value": 621, "paper": 621, "differs": false},
+  {"column": "CMA", "statistic": "R2", "value": 0.452103, "paper": 0.46, "differs": true},
+  {"column": "CMA", "statistic": "RMSE", "value": 17.65029, "paper": 17.55, "differs": true}
+ ]
+}

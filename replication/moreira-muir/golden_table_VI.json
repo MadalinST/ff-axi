@@ -1,0 +1,153 @@
+{
+ "convention": {
+  "rv": "var_ddof1",
+  "monthly_return": "monthly_file",
+  "c_sample": "all_months",
+  "se": "HC1",
+  "rmse_dof": "n-k",
+  "end_month": "2015-04",
+  "weight_months": "all_months",
+  "covariance": "n-1",
+  "normalization": "sum_to_one",
+  "subsample_weights": "full_sample",
+  "subsample_c": "full_sample",
+  "subsample_edges": "year_earlier",
+  "parity_volatility": "monthly",
+  "parity_start": "expanding"
+ },
+ "inputs": {
+  "ff3_daily_201509": "50c21aa85da2fadc46a5ea47be6df34545b3679e40dfd1a3054e61f1f6406e5e",
+  "ff3_monthly_201509": "095f419829ac513de3a6f2e4cdf00cd2b664e51769523600693750c0612c5f81",
+  "mom_daily_201509": "db3537b455b717a439e1fa9508f1a7fba16a2157bc6007c1db929130ead5cf37",
+  "mom_monthly_201509": "53b1dfba3f3fccd47203002a51fc9fcc6c86aa5b3715ab5c6c2c921dc41ade5f",
+  "ff5_daily_201509": "ac06bfb424ceda48748c08eedcf4367500a1d6292b6a6db77f8554a5e734b08b",
+  "ff5_monthly_201509": "970da258f5d9cbd840940f340533b1a2bbc7155d985e7973c551fc02f0c46a2c"
+ },
+ "cells": {
+  "Mkt/alpha": {
+   "value": 4.863953,
+   "reproduced": "4.86",
+   "status": "PASS"
+  },
+  "FF3/alpha": {
+   "value": 4.389916,
+   "reproduced": "4.39",
+   "status": "FAIL"
+  },
+  "FF3 Mom/alpha": {
+   "value": 4.02166,
+   "reproduced": "4.02",
+   "status": "FAIL"
+  },
+  "FF5/alpha": {
+   "value": 1.282174,
+   "reproduced": "1.28",
+   "status": "FAIL"
+  },
+  "FF5 Mom/alpha": {
+   "value": 1.99598,
+   "reproduced": "2.00",
+   "status": "FAIL"
+  },
+  "Mkt/alpha_se": {
+   "value": 1.555276,
+   "reproduced": "1.56",
+   "status": "PASS"
+  },
+  "FF3/alpha_se": {
+   "value": 0.949537,
+   "reproduced": "0.95",
+   "status": "FAIL"
+  },
+  "FF3 Mom/alpha_se": {
+   "value": 0.54933,
+   "reproduced": "0.55",
+   "status": "FAIL"
+  },
+  "FF5/alpha_se": {
+   "value": 0.320098,
+   "reproduced": "0.32",
+   "status": "FAIL"
+  },
+  "FF5 Mom/alpha_se": {
+   "value": 0.386332,
+   "reproduced": "0.39",
+   "status": "FAIL"
+  },
+  "Mkt/N": {
+   "value": 1065,
+   "reproduced": "1065",
+   "status": "PASS"
+  },
+  "FF3/N": {
+   "value": 1065,
+   "reproduced": "1065",
+   "status": "PASS"
+  },
+  "FF3 Mom/N": {
+   "value": 1060,
+   "reproduced": "1060",
+   "status": "PASS"
+  },
+  "FF5/N": {
+   "value": 621,
+   "reproduced": "621",
+   "status": "PASS"
+  },
+  "FF5 Mom/N": {
+   "value": 621,
+   "reproduced": "621",
+   "status": "PASS"
+  },
+  "Mkt/R2": {
+   "value": 0.371322,
+   "reproduced": "0.37",
+   "status": "PASS"
+  },
+  "FF3/R2": {
+   "value": 0.178356,
+   "reproduced": "0.18",
+   "status": "FAIL"
+  },
+  "FF3 Mom/R2": {
+   "value": 0.248337,
+   "reproduced": "0.25",
+   "status": "FAIL"
+  },
+  "FF5/R2": {
+   "value": 0.430553,
+   "reproduced": "0.43",
+   "status": "FAIL"
+  },
+  "FF5 Mom/R2": {
+   "value": 0.373164,
+   "reproduced": "0.37",
+   "status": "FAIL"
+  },
+  "Mkt/RMSE": {
+   "value": 51.388718,
+   "reproduced": "51.39",
+   "status": "PASS"
+  },
+  "FF3/RMSE": {
+   "value": 32.55066,
+   "reproduced": "32.55",
+   "status": "FAIL"
+  },
+  "FF3 Mom/RMSE": {
+   "value": 19.702238,
+   "reproduced": "19.70",
+   "status": "FAIL"
+  },
+  "FF5/RMSE": {
+   "value": 8.550821,
+   "reproduced": "8.551",
+   "status": "FAIL"
+  },
+  "FF5 Mom/RMSE": {
+   "value": 9.156452,
+   "reproduced": "9.156",
+   "status": "FAIL"
+  }
+ }
+}
