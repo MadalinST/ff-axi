@@ -1,5 +1,7 @@
 # ff-axi
 
+[![DOI](https://zenodo.org/badge/github/1480641913.svg)](https://doi.org/10.5281/zenodo.25482776)
+
 A command-line tool for working with the Fama-French factor time series, made for AI agents and for
 people. It downloads the files from Kenneth French's data library when you ask for them, and gives you
 summary statistics, volatility-managed factors, factor regressions and frontier tests as compact
@@ -130,7 +132,7 @@ and the package never include a data file, and the tests use small synthetic fix
 
 If you find a wrong number or a wrong word, please open a
 [GitHub issue](https://github.com/MadalinST/ff-axi/issues). See [CONTRIBUTING.md](https://github.com/MadalinST/ff-axi/blob/main/CONTRIBUTING.md) and
-[SECURITY.md](https://github.com/MadalinST/ff-axi/blob/main/SECURITY.md). To cite ff-axi, see [CITATION.cff](https://github.com/MadalinST/ff-axi/blob/main/CITATION.cff).
+[SECURITY.md](https://github.com/MadalinST/ff-axi/blob/main/SECURITY.md). To cite ff-axi, use doi:[10.5281/zenodo.25482776](https://doi.org/10.5281/zenodo.25482776) or see [CITATION.cff](https://github.com/MadalinST/ff-axi/blob/main/CITATION.cff).
 
 The code is MIT licensed (see [LICENSE](https://github.com/MadalinST/ff-axi/blob/main/LICENSE)); the licence does not cover the Fama-French data.
 Tests: `uv run pytest` (3 to 6 minutes with the pinned files cached), and `uv run ruff check`.
